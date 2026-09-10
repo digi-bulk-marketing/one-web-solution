@@ -1,9 +1,14 @@
 # One Web Solution
 
-- Rebranding ID: 68107a2b41173c203d09cc68
-- User ID: 6592a0fae52f4b11364db42a
-- App name: One Web Solution
-- Product name: Button Sender
+One Web Solution by One Web Solution.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/one-web-solution/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/one-web-solution/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/one-web-solution/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **One Web Solution** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/one-web-solution/releases/latest) and reinstall.
